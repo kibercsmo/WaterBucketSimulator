@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/kibercsmo/Water/build/Base-Debug/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1 @@
+/bin/g++ -g -Wl,--dependency-file=CMakeFiles/Water.dir/link.d CMakeFiles/Water.dir/main.cpp.o CMakeFiles/Water.dir/mainwindow.cpp.o -o Water  -Wl,-rpath,:::::::::::::::::::::: /usr/lib/libQt6Widgets.so.6.11.1 /usr/lib/libQt6Gui.so.6.11.1 /usr/lib/libGLX.so /usr/lib/libOpenGL.so /usr/lib/libQt6Core.so.6.11.1

@@ -1,0 +1,9 @@
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/Water.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/edit_cache.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/rebuild_cache.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/list_install_components.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/install.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/install/local.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/install/strip.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/Water_autogen_timestamp_deps.dir
+/home/kibercsmo/Water/build/Base-Debug/CMakeFiles/Water_autogen.dir
